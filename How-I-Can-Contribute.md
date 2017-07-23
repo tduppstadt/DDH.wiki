@@ -1,5 +1,3 @@
-# How I Can Contribute
-
 # **Overview**
 
 The purpose of this document is to present proposals on ways I may contribute to DuckDuckGo(DDG) and DuckDuckHack(DDH) detailing a project plan how those proposals may be accomplished.
