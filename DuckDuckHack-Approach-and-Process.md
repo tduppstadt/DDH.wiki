@@ -1,4 +1,4 @@
-** DuckDuckHack Approach and Process**
+# ** DuckDuckHack Approach and Process**
 
 # **Overview**
 
