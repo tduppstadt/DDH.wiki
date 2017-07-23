@@ -1,5 +1,3 @@
-# DuckDuckHack Approach and Process
-
 # **Overview**
 
 The purpose of this document is to evaluate the approach and process regarding DuckDuckHack while also detailing *my own* approach and process in tackling this subject. We will be addressing 2 main topics
