@@ -6,6 +6,7 @@ The purpose of this document is to evaluate the approach and process regarding D
 
 - How effective is the current approach?
 - How can we empower the community to implement Instant Answers?
+****
 # ***My*** **Approach and Process**
 ## **First Impressions - DuckDuckGo(DDG)**
 
@@ -33,7 +34,7 @@ It is my opinion that the approach to engage the community to implement instant 
 
 … but once you find your way over the wall and through the fog this is where the community thrives with support and resources and where engagement excels. 
 
-
+****
 # **How can we empower the community to implement Instant Answers?**
 
 **Tear down the wall**. By first engaging people with the DDG search engine itself and getting them excited about all its great features, and informing them of how they can take this tool to the next level, it is then they will be more likely to engage the community. 
@@ -51,7 +52,7 @@ It is my opinion that the approach to engage the community to implement instant 
 - Identifying and resolving errors in documentation. Although the current setups and walk through are detailed I found issues in both. Given that these are essentially the gateways for future collaborators it is critical that these remain constantly tested and up to date. Having new people test those would be ideal cause they are your target.
 
 The rest is gravy. 😃 
-
+****
 # **Conclusion**
 
 Personally in my research I have found that DDG is an incredibly useful application with the ability to personalize it to suit my needs. That’s powerful. Combined with great community support and a wealth of resources to expand only to the limits of your own creativity. But as I said, it was only through “my research” that I was able to find what was possible. It is only through engaging the user first through DDG that you will engage users into the community. From there it is important to provide a clear, decisive path to the resources and development community.
